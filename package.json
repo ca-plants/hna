@@ -1,0 +1,20 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "npx ca-plant-list -b /hna",
+    "check": "npm run eslint && npm run tsc",
+    "eslint": "eslint",
+    "prettier": "prettier -l .",
+    "tsc": "tsc"
+  },
+  "devDependencies": {
+    "@ca-plant-list/ca-plant-list": "^0.4.52",
+    "@eslint/js": "^10.0.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "siteName": "Hillside Natural Area Plants",
+  "options": { "include_standard_markdown": "false" },
+  "calflora": { "polygon_id": "rx270232" },
+  "inat": { "place_id": "209163", "include_casual": "true" },
+  "labels": {
+    "status-NC": "CA native introduced to HNA"
+  }
+}

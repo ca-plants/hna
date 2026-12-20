@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "siteName": { "type": "string" },
+    "options": {
+      "type": "object",
+      "properties": {
+        "include_standard_markdown": {
+          "type": "string",
+          "enum": ["false", "true"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "calflora": {
+      "type": "object",
+      "properties": {
+        "polygon_id": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "inat": {
+      "type": "object",
+      "properties": {
+        "include_casual": { "type": "string", "enum": ["false", "true"] },
+        "place_id": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "labels": {
+      "type": "object",
+      "properties": {
+        "status-NC": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
