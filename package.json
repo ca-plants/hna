@@ -8,12 +8,12 @@
     "tsc": "tsc"
   },
   "devDependencies": {
-    "@ca-plant-list/ca-plant-list": "^0.4.53",
+    "@ca-plant-list/ca-plant-list": "^0.4.54",
     "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "prettier": "^3.10.3",
     "typescript": "^7.1.2"
   }
